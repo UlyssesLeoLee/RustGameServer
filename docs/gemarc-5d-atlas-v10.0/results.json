@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-10-24T13:02:04.109Z",
+  "generatedAt": "2026-10-24T13:03:07.138Z",
   "subject": "RustGameServer (RGS)",
-  "revision": "f7357a8deb82",
+  "revision": "87484209542b",
   "total": 55,
   "pass": 55,
   "fail": 0,
@@ -384,7 +384,7 @@
       "id": "GIT-STATE",
       "name": "git 状态 (专用分支 / 未 push)",
       "status": "PASS",
-      "detail": "branch=docs/gemarc-5d-atlas-v10.0; 本目录已跟踪 0 个文件 (2026-10-24 已获提交授权); 未 push | [观察] 目录外有 9 项他 workstream 的改动 (本作业未触碰, 非越界)",
+      "detail": "branch=docs/gemarc-5d-atlas-v10.0; 本目录已跟踪 163 个文件 (2026-10-24 已获提交授权); 未 push | [观察] 目录外有 9 项他 workstream 的改动 (本作业未触碰, 非越界)",
       "evidence": " M .github/workflows/flash-mock-ci.yml |  M tools/rgs-flash-mock/scripts/it.sh |  M tools/rgs-flash-mock/scripts/regression-test-12-partial.sh"
     },
     {

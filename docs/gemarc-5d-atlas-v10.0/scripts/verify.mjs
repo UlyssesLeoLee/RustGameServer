@@ -428,7 +428,11 @@ try {
   // ただし governance は以下を要求する:
   //   1) 専用ブランチ上にあること (dev / main 直撃は禁止)
   //   2) まだ push されていないこと (push は別途許可が必要)
-  const tracked = execFileSync('git', ['-C', ROOT, 'ls-files', 'docs/gemarc-5d-atlas-v10.0/'], { encoding: 'utf8' }).trim();
+  // 注意: `git -C ROOT` は cwd を ROOT (= 本ディレクトリ) に移すので、
+  // ls-files のパスは **リポジトリルート相対ではなく cwd 相対** で渡すこと。
+  // 旧実装はリポジトリ相対パス ('docs/gemarc-5d-atlas-v10.0/') を渡していて
+  // 常に 0 件を返していた (メッセージが嘘になる)。
+  const tracked = execFileSync('git', ['-C', ROOT, 'ls-files', '--', '.'], { encoding: 'utf8' }).trim();
   const trackedFiles = tracked ? tracked.split('\n').filter(Boolean).length : 0;
   const isCommitted = trackedFiles > 0;
   const EXPECT_BRANCH = 'docs/gemarc-5d-atlas-v10.0';
