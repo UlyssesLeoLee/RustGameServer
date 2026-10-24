@@ -1,0 +1,31 @@
+{
+  "name": "gemarc-5d-atlas-v10",
+  "version": "10.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Universal GemArc 5D Design Atlas v10.0 — offline single-file HTML design atlas (0D-5D + Konva prototype workbench) for RustGameServer",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/run-checks.mjs",
+    "test:unit": "vitest run --coverage",
+    "test:e2e": "playwright test --project=file-desktop",
+    "test:a11y": "playwright test --project=file-desktop tests/e2e/j05-a11y.spec.ts",
+    "test:visual": "node tests/verify-visual.mjs qa/visual",
+    "verify": "node scripts/verify.mjs",
+    "qa": "node scripts/generate-qa-report.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "graphology": "^0.25.4",
+    "konva": "^9.3.16",
+    "three": "^0.160.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "@types/three": "^0.160.0",
+    "@vitest/coverage-v8": "^2.1.9",
+    "axe-core": "^4.10.2",
+    "esbuild": "^0.24.0",
+    "vitest": "^2.1.8"
+  }
+}

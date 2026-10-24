@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "builtAt": "2026-10-24T12:56:43.725Z",
+  "production": true,
+  "entry": "index.html",
+  "dist": "dist/index.html",
+  "singleFile": true,
+  "offline": {
+    "runtimeNetworkRequests": 0,
+    "usesEsModuleImport": false,
+    "usesEval": false,
+    "usesRemoteCdn": false,
+    "note": "所有模型 JSON 与三方库在构建期内联; 运行时零 fetch / 零 import / 零 eval。"
+  },
+  "artifacts": [
+    {
+      "path": "index.html",
+      "bytes": 1789251,
+      "sha256": "699179fd75cda001ddc82b78fe4c60adb0bf9b327cbacbf3ae10be838dded022"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 1789251,
+      "sha256": "699179fd75cda001ddc82b78fe4c60adb0bf9b327cbacbf3ae10be838dded022"
+    }
+  ],
+  "bundles": {
+    "js": {
+      "bytes": 1771468,
+      "sha256": "331200650cf41543fc784d186eebe17425e008b87d92f527767da9b0398882ad"
+    },
+    "css": {
+      "bytes": 11110,
+      "sha256": "1889b29c29273e27325a4e143d54cda88f8793983b31d0679365e9b990a34237"
+    }
+  },
+  "thirdParty": [
+    {
+      "name": "three",
+      "version": "0.160.1",
+      "license": "MIT",
+      "usage": "3D 场景渲染 (真实几何/材质/相机/拾取)"
+    },
+    {
+      "name": "konva",
+      "version": "9.3.16",
+      "license": "MIT",
+      "usage": "原型工作区 WYSIWYG 舞台 (开源核心, 非 Polotno 付费版)"
+    },
+    {
+      "name": "graphology",
+      "version": "0.25.4",
+      "license": "MIT",
+      "usage": "图模型底座 (Node/Edge/邻接)"
+    }
+  ],
+  "generatedFrom": {
+    "script": "scripts/build.mjs",
+    "source": "src/",
+    "models": "models/"
+  },
+  "note": "生成物与源码分离: index.html / dist/ 为构建产物, src/ 与 models/ 为可维护来源。"
+}

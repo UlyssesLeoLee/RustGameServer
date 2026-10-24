@@ -1,0 +1,18 @@
+# ── RustGameServer / gemarc-5d-atlas-v10.0 ─────────────────────────────
+# 依存 (リポジトリ根の .gitignore にも node_modules/ があるが二重で保険)
+/node_modules/
+
+# esbuild の中間出力 (build.mjs が毎回再生成する)
+/.build/
+
+# Playwright の実行時アーティファクト (再生成可能)
+# ※ 先頭の "/" でルート固定。`qa/test-results/` は**証跡**なので除外しない。
+/test-results/
+/playwright-report/
+/blob-report/
+/.playwright/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+*.swp
