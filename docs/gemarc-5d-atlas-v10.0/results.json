@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-10-24T12:55:50.438Z",
+  "generatedAt": "2026-10-24T13:02:04.109Z",
   "subject": "RustGameServer (RGS)",
-  "revision": "b6a998174582",
+  "revision": "f7357a8deb82",
   "total": 55,
   "pass": 55,
   "fail": 0,
@@ -167,7 +167,7 @@
       "id": "ART-QA_FINAL.md",
       "name": "必需产物 QA_FINAL.md",
       "status": "PASS",
-      "detail": "8907 字节, 有实质内容",
+      "detail": "8949 字节, 有实质内容",
       "evidence": null
     },
     {

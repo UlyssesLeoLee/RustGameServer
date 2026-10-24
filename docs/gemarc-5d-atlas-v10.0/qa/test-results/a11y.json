@@ -1,0 +1,60 @@
+{
+  "projects": {
+    "file-desktop": {
+      "scannedAt": "2026-10-24T13:01:46.701Z",
+      "dimensions": [
+        {
+          "dim": "1D",
+          "violations": [],
+          "ruleCount": 30,
+          "elementCount": 280,
+          "axeVersion": "4.14.0"
+        },
+        {
+          "dim": "2D",
+          "violations": [],
+          "ruleCount": 33,
+          "elementCount": 1217,
+          "axeVersion": "4.14.0"
+        },
+        {
+          "dim": "3D",
+          "violations": [],
+          "ruleCount": 31,
+          "elementCount": 357,
+          "axeVersion": "4.14.0"
+        },
+        {
+          "dim": "4D",
+          "violations": [],
+          "ruleCount": 32,
+          "elementCount": 361,
+          "axeVersion": "4.14.0"
+        },
+        {
+          "dim": "5D",
+          "violations": [],
+          "ruleCount": 38,
+          "elementCount": 477,
+          "axeVersion": "4.14.0"
+        },
+        {
+          "dim": "Prototype",
+          "violations": [],
+          "ruleCount": 32,
+          "elementCount": 155,
+          "axeVersion": "4.14.0"
+        },
+        {
+          "dim": "0D",
+          "violations": [],
+          "ruleCount": 35,
+          "elementCount": 1274,
+          "axeVersion": "4.14.0"
+        }
+      ],
+      "totalViolations": 0
+    }
+  },
+  "totalViolations": 0
+}
