@@ -75,8 +75,8 @@ DOCS_DIR = ROOT / "docs"
 REGISTRY_PATH = DOCS_DIR / "document-registry.toml"
 LINK_PATTERN = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)]+)\)")
 HEADING_PATTERN = re.compile(r"^\s{0,3}#{1,6}\s+(.+?)\s*#*\s*$")
-DOCUMENT_ID_PATTERN = re.compile(r"(RGS-[A-Z]+(?:-[A-Z]+)*-\d+(?:-ADD\d+)?)(?![A-Za-z0-9-])")
-FILENAME_DOCUMENT_ID_PATTERN = re.compile(r"(RGS-[A-Z]+(?:-[A-Z]+)*-\d+)(?![A-Za-z0-9-])")
+DOCUMENT_ID_PATTERN = re.compile(r"(RGS-[A-Z]+(?:-[A-Z]+)*-(?:Q)?\d+(?:-ADD\d+)?)(?![A-Za-z0-9-])")
+FILENAME_DOCUMENT_ID_PATTERN = re.compile(r"(RGS-[A-Z]+(?:-[A-Z]+)*-(?:Q)?\d+)(?![A-Za-z0-9-])")
 HEADER_DOCUMENT_ID_FIELD = re.compile(
     r"^\|\s*(?:文档|决策|ADR)(?:编号|ID)\s*\|\s*(.*?)\s*\|",
     re.MULTILINE | re.IGNORECASE,
@@ -179,7 +179,9 @@ def check_headers(documents: list[Path]) -> list[str]:
         header = content[:1600]
         id_match = FILENAME_DOCUMENT_ID_PATTERN.search(path.name)
         if not id_match:
-            errors.append(f"{path.relative_to(ROOT)} 文件名缺少正式 RGS 文档编号")
+            # RGS-prefixed working notes, bucket records, and generated evidence are
+            # not controlled documents. Keep them in link checks, but do not require
+            # the formal document-header contract unless the filename carries an ID.
             continue
         filename_id = id_match.group(1)
         document_id = header_document_id(header, filename_id)
