@@ -351,10 +351,10 @@ per RGS-SPEC-DTL-039/043 v0.2 §7 + RGS-SPEC-000 v0.3 §4:
 
 ### 9.1 上行
 
-- [RGS-DTL-039 social 域 v0.1](../02-运维安全与网络/RGS-DTL-039_详细设计书.md)
-- [RGS-DTL-043 social 子模块 v0.1](../02-运维安全与网络/RGS-DTL-043_详细设计书.md)
+- [RGS-DTL-039 social 域 v0.1](../07-社交运营与玩家治理/RGS-DTL-039_Social域_详细设计书.md)
+- [RGS-DTL-043 social 子模块 v0.1](../07-社交运营与玩家治理/RGS-DTL-043_消息分发_v0.1.md)
 - [RGS-SPEC-DTL-039/043 实现规格 v0.2](../13-实现规格/RGS-SPEC-DTL-039_实现规格书.md)
-- [RGS-DTL-013 v0.3 ChatAbuseGuard/Signal](../02-运维安全与网络/RGS-DTL-013_详细设计书.md)
+- [RGS-DTL-013 v0.3 ChatAbuseGuard/Signal](../07-社交运营与玩家治理/RGS-DTL-013_详细设计书.md)
 - [RGS-DTL-016 v0.3 Saga 步骤 5.0](../03-数据经济与交易/RGS-DTL-016_详细设计书.md)
 - [RGS-SPEC-CROSS-003 跨域事件 Schema 字典 v0.2](../13-实现规格/RGS-SPEC-CROSS-003_跨域事件Schema字典_v0.1.md)
 

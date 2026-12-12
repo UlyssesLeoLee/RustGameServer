@@ -115,7 +115,7 @@
 | RGS-DTL-035 | [RGS-SPEC-DTL-035](RGS-SPEC-DTL-035_实现规格书.md) | Agent runtime | 待 DTL/DD 签字 |
 | RGS-DTL-036 | [RGS-SPEC-DTL-036](RGS-SPEC-DTL-036_实现规格书.md) | Player App、player_db、plugin host | 待 DTL/DD 签字 |
 | RGS-DTL-037 | [RGS-SPEC-DTL-037](RGS-SPEC-DTL-037_实现规格书.md) | Economy App、economy_db | 待 DTL/DD 签字 |
-| RGS-DTL-038 | [RGS-SPEC-DTL-038](RGS-SPEC-DTL-038_实现规格书.md) | Match App、match_db | 待 DTL/DD 签字 |
+| RGS-DTL-038 | RGS-SPEC-DTL-038（待创建） | Match App、match_db | 待 DTL/DD 签字 |
 | RGS-DTL-039 | [RGS-SPEC-DTL-039](RGS-SPEC-DTL-039_实现规格书.md) | Social App、social_db | 待 DTL/DD 签字 |
 | RGS-DTL-040 | [RGS-SPEC-DTL-040](RGS-SPEC-DTL-040_实现规格书.md) | Admin App、admin_db、ClusterOps | 待 DTL/DD 签字 |
 

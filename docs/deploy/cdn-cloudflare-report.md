@@ -8,9 +8,9 @@
 **适用范围**：客户端可恢复下载 SDK（`rgs-asset-download`）后端选型决策
 **关联**：
 - 上行：[RGS-IMPL-PLAN-CDN-001 v0.1 §3.5](../12-工作流/RGS-IMPL-PLAN-CDN-001_断点续传实施计划_v0.1.md)
-- [RGS-DTL-041 详细设计](../01-核心架构与设计模式/RGS-DTL-031_集群运营管理_每功能原子升级_详细设计.md)
-- [ARC-045 客户端资源分发与热更新](../00-基本与治理/)(per WBS §16.2 L4 #2072)
-- [RGS-REQ-004 §3.7 AC-CDN-110~118](../../RGS-REQ-004_需求规约.md)
+- [RGS-DTL-041 详细设计](../04-客户端与SDK/RGS-DTL-041_客户端资源分发的断点续传与可恢复下载_详细设计书.md)
+- [ARC-045 客户端资源分发与热更新](../04-客户端与SDK/RGS-REQ-036_客户端资源分发的断点续传与可恢复下载_需求定义书.md)(per WBS §16.2 L4 #2072)
+- [RGS-REQ-004 §3.7 AC-CDN-110~118](../00-基准与治理/RGS-REQ-004_附件C_可追溯性矩阵.md)
 - M-2072.1~3 IT 测试：`crates/rgs-asset-download/tests/it_cloudflare_{edge,canary}.rs`
 - 上游：M-2069 MinIO 自托管实测报告 `docs/deploy/cdn-minio-it-report.md`（per #2069）
 
@@ -258,9 +258,9 @@ RGS_CANARY_PROBES=200 \
 ### 8.1 关联文档
 
 - [RGS-IMPL-PLAN-CDN-001 v0.1 §3.5](../12-工作流/RGS-IMPL-PLAN-CDN-001_断点续传实施计划_v0.1.md) — L4 #2072 任务源
-- [RGS-ADR-0052 v0.2 数据主权与商业 CDN 选型](../02-决策记录/)（per OPEN-QA-001 Q-D-06）
-- [RGS-ARC-007 canary service 控制平面](../00-基本与治理/)（per §4.2 fallback 路径）
-- [DTL-007 灰度判定服务](../01-核心架构与设计模式/)（per canary weight 来源）
+- [RGS-ADR-0044 客户端资源分发默认自托管开源](../08-架构决策记录/RGS-ADR-0044_客户端资源分发默认自托管开源.md)（per OPEN-QA-001 Q-D-06）
+- RGS-ARC-007 canary service 控制平面（设计文档待补，per §4.2 fallback 路径）
+- 灰度判定服务设计（文档待补，per canary weight 来源）
 
 ### 8.2 后续任务（待 SRE 接力）
 

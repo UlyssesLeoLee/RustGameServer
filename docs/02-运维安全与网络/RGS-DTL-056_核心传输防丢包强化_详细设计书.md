@@ -365,12 +365,12 @@ rgs-contracts-network ──> rgs-fec  (DatagramFrame 消息定义反向被引�
 
 ## 8.1 跨文档引用
 
-- **父**：[RGS-REQ-038](../RGS-REQ-038_核心传输防丢包强化与周边协议选型_需求定义书.md) §5/§7/§9
+- **父**：[RGS-REQ-038](RGS-REQ-038_核心传输防丢包强化与周边协议选型_需求定义书.md) §5/§7/§9
 - **父**：[RGS-BAS-056](RGS-BAS-056_核心传输防丢包强化与周边协议选型_基本设计书.md) §4/§5/§6
 - **相关**：[RGS-DTL-006 §4](RGS-DTL-006_详细设计书.md) 网络协议栈物理设计（不改）
-- **相关**：[RGS-DTL-001 §4](RGS-DTL-001_详细设计书.md) player_db.outbox 物理 DDL
+- **相关**：[RGS-DTL-001 §4](../01-核心架构与设计模式/RGS-DTL-001_详细设计书.md) player_db.outbox 物理 DDL
 - **相关**：[RGS-DTL-004 §3.4](RGS-DTL-004_详细设计书.md) 指标目录（本文 §7.2 新增指标）
-- **相关**：[RGS-DTL-007 §3](RGS-DTL-007_详细设计书.md) 数据库设计标准（本文 §5.3 待实施 migration 遵循）
+- **相关**：[RGS-DTL-007 §3](../03-数据经济与交易/RGS-DTL-007_详细设计书.md) 数据库设计标准（本文 §5.3 待实施 migration 遵循）
 - **相关**：[RGS-IMPL-001 §1.3/§2/§3](../13-实现规格/RGS-IMPL-001_实施约定与工程边界.md) 实施门禁与工程边界
 - **相关**：[RGS-SPEC-CROSS-002](../13-实现规格/RGS-SPEC-CROSS-002_gRPC_Proto风格指南_v0.1.md) proto 风格
 

@@ -299,7 +299,7 @@ cargo test -p rgs-asset-download -p it_minio_platform -- --ignored ac_cdn_113
 - 上行：
   - [RGS-IMPL-PLAN-CDN-001 v0.1](../12-工作流/RGS-IMPL-PLAN-CDN-001_断点续传实施计划_v0.1.md)
   - [RGS-SPEC-DTL-041 v0.2](../13-实现规格/RGS-SPEC-DTL-041_实现规格书.md)
-  - [RGS-REQ-004 §3.7（AC-CDN-110~118 追踪矩阵）](../00-基本与治理/requirements/)
+  - [RGS-REQ-004 §3.7（AC-CDN-110~118 追踪矩阵）](../00-基准与治理/RGS-REQ-004_附件C_可追溯性矩阵.md)
 - 下行：
   - [RGS-IT-REPORT-CDN-002（PH-5 Cloudflare 接力报告，待 WF-1-2072 创建）](../deploy/)
   - [RGS-LOAD-REPORT-CDN-001（100 万级 chunk Load 详细报告，待 ST 跑完回填）](../deploy/)

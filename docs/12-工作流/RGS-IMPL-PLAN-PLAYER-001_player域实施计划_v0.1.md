@@ -387,7 +387,7 @@ per RGS-SPEC-DTL-044 v0.2 §7 + RGS-SPEC-000 v0.3 §4:
 
 - [RGS-DTL-044 player 主表 v0.1](../02-运维安全与网络/RGS-DTL-044_player主表_v0.1.md)
 - [RGS-SPEC-DTL-044 实现规格 v0.2](../13-实现规格/RGS-SPEC-DTL-044_实现规格书.md)
-- [RGS-DTL-001 v0.6 §7.2.1 ARC-013](../02-运维安全与网络/RGS-DTL-001_详细设计书.md)
+- [RGS-DTL-001 v0.6 §7.2.1 ARC-013](../01-核心架构与设计模式/RGS-DTL-001_详细设计书.md)
 - [RGS-SPEC-CROSS-001 错误码字典 v0.2](../13-实现规格/RGS-SPEC-CROSS-001_错误码字典_v0.1.md)
 - [RGS-SPEC-CROSS-002 gRPC Proto 风格指南 v0.2](../13-实现规格/RGS-SPEC-CROSS-002_gRPC_Proto风格指南_v0.1.md)
 - [RGS-SPEC-CROSS-006 日志 trace_id 传播规范 v0.2](../13-实现规格/RGS-SPEC-CROSS-006_日志trace_id传播规范_v0.1.md)

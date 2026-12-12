@@ -9,7 +9,7 @@
 | 决策来源 | RGS-OPEN-QA-001 v0.2 Q-D-05 + DTL-031 §4.3 + handoff §4.3 + RGS-ADR-0052 §3 Active-Active all-reachable PFAU |
 | 决策人 | Ulysses（一身 12 角色，per DEC-008）|
 | 关联 | DTL-031 §4.3（300s/120s 待验证规划参数）+ RGS-ADR-0052 v0.1（Active-Active 拓扑）+ RGS-OPEN-QA-001 v0.2 Q-D-05（"13min > 5min RTO 上限冲突"答复）|
-| 父任务 | [WF-1-55.40](../../12-工作流/RGS-WBS-001_L4任务进度表_v0.4.md) |
+| 父任务 | [WF-1-55.40](../12-工作流/RGS-WBS-001_L4任务进度表_v0.4.md) |
 
 ---
 
@@ -209,7 +209,7 @@ R1_total = T_observe + T_timeout + T_broadcast + T_ack + T_human
 
 - **父疑问**：[RGS-OPEN-QA-001 v0.2 Q-D-05](../00-基准与治理/RGS-OPEN-QA-001_设计制造编程疑问集_v0.1.md)
 - **跟踪表**：[RGS-OPEN-QA-001-ACTIONS-v0.3.md §3 A-05](../00-基准与治理/RGS-OPEN-QA-001-ACTIONS-v0.3.md)
-- **父任务**：[WF-1-55.40](../../12-工作流/RGS-WBS-001_L4任务进度表_v0.4.md)
+- **父任务**：[WF-1-55.40](../12-工作流/RGS-WBS-001_L4任务进度表_v0.4.md)
 - **DTL-031**：`docs/01-核心架构与设计模式/RGS-DTL-031_集群运营中心与每功能原子升级_详细设计书.md` §4.3
 - **ADR-0052**：`docs/08-架构决策记录/RGS-ADR-0052_Active-Active_ClusterOpsService与all-reachable_PFAU容错哲学.md`
 - **handoff §4.3**：`docs/deploy/phase-0-5-handoff.md` §4.3（R1 估算来源）

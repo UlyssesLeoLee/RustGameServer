@@ -143,7 +143,7 @@ pending → in_progress (start) → done (done)
 - 脚本：`scripts/wbs_list.ps1` / `wbs_create_worktree.ps1` / `wbs_task_progress.ps1` / `wbs_merge.ps1`
 - DAG 依赖：RGS-WBS-001_DAG_v0.3.md
 - 治理：RGS-PLAN-001 v0.8 §3.4.4 + RGS-QA-001 v0.13
-- **11 份 log 核验**：[`docs/deploy/code-logs-verification-report.md`](..\..\deploy\code-logs-verification-report.md)（per WF-1-55.50 + ACTIONS-v0.3 C-03，v0.7 加）
+- **11 份 log 核验**：[`docs/deploy/code-logs-verification-report.md`](../deploy/code-logs-verification-report.md)（per WF-1-55.50 + ACTIONS-v0.3 C-03，v0.7 加）
 
 ---
 
@@ -226,7 +226,7 @@ git diff docs/12-工作流/RGS-WBS-001_L4任务进度表_v0.X.md
 - ❌ **log 引用"已合并到 main"作为完成判据** —— 合并 ≠ 任务完成（per 反馈单 Issue 4）
 - ❌ **log 把 4 份 B-CODE 当成 11 份** —— 实际是 7 G-CODE + 4 B-CODE = 11 份（per ACTIONS-v0.3 C-03 修正）
 
-**现有 11 份 log 核验报告**：[`docs/deploy/code-logs-verification-report.md`](..\..\deploy\code-logs-verification-report.md)（per WF-1-55.50 + ACTIONS-v0.3 C-03）
+**现有 11 份 log 核验报告**：[`docs/deploy/code-logs-verification-report.md`](../deploy/code-logs-verification-report.md)（per WF-1-55.50 + ACTIONS-v0.3 C-03）
 
 ---
 

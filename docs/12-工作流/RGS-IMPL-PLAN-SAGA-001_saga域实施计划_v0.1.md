@@ -375,18 +375,18 @@ per RGS-SPEC-DTL-100/101/102 v0.2 §7 + RGS-SPEC-000 v0.3 §4 + RGS-IMPL-100 v0.
 
 ### 9.1 上行
 
-- [RGS-DTL-100 Saga 协调器 v0.2](../02-运维安全与网络/RGS-DTL-100_详细设计书.md)
-- [RGS-DTL-101 Saga 事务日志 v0.1](../02-运维安全与网络/RGS-DTL-101_详细设计书.md)
-- [RGS-DTL-102 Saga 步骤注册 v0.1](../02-运维安全与网络/RGS-DTL-102_详细设计书.md)
+- [RGS-DTL-100 Saga 协调器 v0.2](../01-核心架构与设计模式/RGS-DTL-100_Saga业务模式设计_v0.1.md)
+- [RGS-DTL-101 Saga 事务日志 v0.1](../01-核心架构与设计模式/RGS-DTL-101_OperationPolicy与AuthorityBoundary设计_v0.1.md)
+- [RGS-DTL-102 Saga 步骤注册 v0.1](../01-核心架构与设计模式/RGS-DTL-102_Saga故障恢复设计_v0.1.md)
 - [RGS-SPEC-DTL-100/101/102 实现规格 v0.2](../13-实现规格/RGS-SPEC-DTL-100_实现规格书.md)
 - [RGS-DTL-015 v0.2 §3.4 Saga 步骤编号映射](../03-数据经济与交易/RGS-DTL-015_详细设计书.md)
 - [RGS-DTL-016 v0.3 Saga 异常分支](../03-数据经济与交易/RGS-DTL-016_详细设计书.md)
-- [RGS-REQ-100 Saga 事务系统 v0.1](../00-基准与治理/requirements/RGS-REQ-100_Saga事务系统需求定义_v0.1.md)
-- [RGS-DEC-Q003 跨 DB Saga](../00-基准与治理/RGS-DEC-Q003_跨DBSaga决策_v0.1.md)
+- [RGS-REQ-100 Saga 事务系统 v0.1](../00-基准与治理/requirements/RGS-REQ-100_Saga事务系统需求定义书_v0.1.md)
+- [RGS-DEC-Q003 跨 DB Saga](../00-基准与治理/RGS-DEC-Q003_跨DBSaga审批_v0.1.md)
 - [RGS-IMPL-100 Saga 实施规范 v0.1](../13-实现规格/RGS-IMPL-100_Saga事务系统实施规范_v0.1.md)
-- [RGS-REV-005 附件 B 6 场景演练](../00-基准与治理/reviews/RGS-REV-005_附件B_Saga场景演练_v0.1.md)
+- [RGS-REV-005 附件 B 6 场景演练](../00-基准与治理/reviews/RGS-REV-005_附件B_Saga演练场景_v0.1.md)
 - [RGS-SPEC-CROSS-003 跨域事件 Schema 字典 v0.2](../13-实现规格/RGS-SPEC-CROSS-003_跨域事件Schema字典_v0.1.md)
-- [RGS-ADR-0015 Saga 适用边界 + 单一调解者原则](../00-基准与治理/RGS-DEC-Q003_跨DBSaga决策_v0.1.md)
+- [RGS-ADR-0015 Saga 适用边界 + 单一调解者原则](../08-架构决策记录/RGS-ADR-0015_工作流（Saga）适用边界与单一调解者原则.md)
 
 ### 9.2 下行
 

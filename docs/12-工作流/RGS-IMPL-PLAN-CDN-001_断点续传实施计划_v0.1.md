@@ -417,8 +417,8 @@ Select-String -Path crates/rgs-asset-download/src/chunk_orchestrator.rs -Pattern
 
 - 上行：
   - [SPEC-DTL-041 实现规格书 v0.2](../13-实现规格/RGS-SPEC-DTL-041_实现规格书.md)
-  - [RGS-DTL-041 详细设计](../01-核心架构与设计模式/RGS-DTL-031_集群运营管理_每功能原子升级_详细设计.md)（DTL-031 的衍生，按 ARC-051 Feature 注册）
-  - [ARC-045 客户端资源分发与热更新](../00-基本与治理/)
+  - [RGS-DTL-041 详细设计](../04-客户端与SDK/RGS-DTL-041_客户端资源分发的断点续传与可恢复下载_详细设计书.md)（DTL-031 的衍生，按 ARC-051 Feature 注册）
+  - [ARC-045 客户端资源分发与热更新](../04-客户端与SDK/RGS-REQ-036_客户端资源分发的断点续传与可恢复下载_需求定义书.md)
   - [WBS-001 §16.2 L4 #2063/#2064/#2065/#2069/#2072](RGS-WBS-001_瀑布式工作分解结构_v0.3.md)
   - [RGS-PLAN-001 v1.1 项目实施计划](RGS-PLAN-001_项目实施计划_v1.0.md)
   - [RGS-TS-001 v0.6 §6.2 token-OLU](../10-技术选型/RGS-TS-001_主要技术选型报告.md)

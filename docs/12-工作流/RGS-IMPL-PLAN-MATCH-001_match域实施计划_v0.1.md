@@ -355,9 +355,9 @@ per RGS-SPEC-DTL-026 v0.2 §7 + RGS-SPEC-000 v0.3 §4:
 
 ### 9.1 上行
 
-- [RGS-DTL-026 match 域 v0.4](../02-运维安全与网络/RGS-DTL-026_详细设计书.md)
+- [RGS-DTL-026 match 域 v0.4](../07-社交运营与玩家治理/RGS-DTL-026_详细设计书.md)
 - [RGS-SPEC-DTL-026 实现规格 v0.2](../13-实现规格/RGS-SPEC-DTL-026_实现规格书.md)
-- [RGS-DTL-001 v0.6 §7.2.1 ARC-013](../02-运维安全与网络/RGS-DTL-001_详细设计书.md)
+- [RGS-DTL-001 v0.6 §7.2.1 ARC-013](../01-核心架构与设计模式/RGS-DTL-001_详细设计书.md)
 - [RGS-DTL-016 v0.3 Saga 步骤 3.0/4.0](../03-数据经济与交易/RGS-DTL-016_详细设计书.md)
 - [RGS-SPEC-CROSS-003 跨域事件 Schema 字典 v0.2](../13-实现规格/RGS-SPEC-CROSS-003_跨域事件Schema字典_v0.1.md)
 

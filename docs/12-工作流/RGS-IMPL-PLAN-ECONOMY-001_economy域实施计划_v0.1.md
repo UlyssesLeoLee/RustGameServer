@@ -373,8 +373,8 @@ per RGS-SPEC-DTL-037 v0.2 §7 + RGS-SPEC-000 v0.3 §4:
 - [RGS-DTL-037 Economy 域 v0.2](../03-数据经济与交易/RGS-DTL-037_Economy域_详细设计书.md)
 - [RGS-SPEC-DTL-015/016/037 实现规格 v0.2](../13-实现规格/RGS-SPEC-DTL-015_实现规格书.md)
 - [RGS-REQ-018 玩家间交易系统](../03-数据经济与交易/RGS-REQ-018_玩家间交易系统_需求定义书.md)
-- [RGS-REQ-100 Saga 事务系统 v0.1](../00-基准与治理/requirements/RGS-REQ-100_Saga事务系统需求定义_v0.1.md)
-- [RGS-DEC-Q003 跨 DB Saga](../00-基准与治理/RGS-DEC-Q003_跨DBSaga决策_v0.1.md)
+- [RGS-REQ-100 Saga 事务系统 v0.1](../00-基准与治理/requirements/RGS-REQ-100_Saga事务系统需求定义书_v0.1.md)
+- [RGS-DEC-Q003 跨 DB Saga](../00-基准与治理/RGS-DEC-Q003_跨DBSaga审批_v0.1.md)
 - [RGS-SPEC-CROSS-003 跨域事件 Schema 字典 v0.2](../13-实现规格/RGS-SPEC-CROSS-003_跨域事件Schema字典_v0.1.md)
 
 ### 9.2 下行
