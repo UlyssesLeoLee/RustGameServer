@@ -2,7 +2,7 @@
 
 | 字段 | 值 |
 |---|---|
-| 文档 ID | RGS-DEC-NOGO-001 |
+| 文档编号 | RGS-DEC-NOGO-001 |
 | 版本 | v0.1(2026-08-24 一人公司决策) |
 | 依据 | DEC-008(一人公司治理基线,Ulysses = 全部 12 类角色实际签) |
 | 关联 | RGS-PLAN-001 v0.8 §3.3 7 G-CODE + `docs/deploy/07-no-go-checklist_business_v0.1.md` 4 B-CODE + `RGS-INC-002_Phase_0.5_启动计划_v0.1.md` |
