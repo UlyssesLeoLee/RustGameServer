@@ -26,7 +26,7 @@ jobs:
           from pathlib import Path
 
           changes = {
-              "docs/00-基准与治理/RGS-DB-BAS-001_数据库表设计三分类横展开基本设计书_v0.3.md": [
+              "docs/00-基准与治理/RGS-DB-BAS-001_数据库表设计三分类横展开基本设计书_v0.2.md": [
                   ("../15-IPA-DB表设计书/00-目录与全貌清单.md", "../15-IPA-DB表设计书/00-总览与全表清单.md"),
               ],
               "docs/00-基准与治理/RGS-DEC-019_PFAU_RTO分级_v0.1.md": [
@@ -88,9 +88,6 @@ jobs:
               ],
               "docs/14-项目管理/RGS-PM-ULYS-1-COMPLETION_v0.1.md": [
                   ("lidian727@gmail.com", "`lidian727@gmail.com`"),
-              ],
-              "docs/15-IPA-DB表设计书/14-分区策略与生命周期.md": [
-                  ("../00-基准与治理/RGS-DB-BAS-001_数据库表设计三分类横展开基本设计书_v0.2.md", "../00-基准与治理/RGS-DB-BAS-001_数据库表设计三分类横展开基本设计书_v0.3.md"),
               ],
               "docs/deploy/cdn-cloudflare-report.md": [
                   ("[RGS-DTL-041 详细设计](../01-核心架构与设计模式/RGS-DTL-031_集群运营管理_每功能原子升级_详细设计.md)",
