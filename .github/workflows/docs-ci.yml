@@ -27,6 +27,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Enforce agent-context budget
+        run: |
+          bytes="$(wc -c < AGENTS.md | tr -d ' ')"
+          if [ "$bytes" -gt 8192 ]; then
+            echo "::error::AGENTS.md is ${bytes} bytes; limit is 8192."
+            exit 1
+          fi
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
