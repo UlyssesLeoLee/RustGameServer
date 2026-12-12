@@ -80,7 +80,7 @@ jobs:
                   ("../02-运维安全与网络/RGS-DTL-043_详细设计书.md", "../07-社交运营与玩家治理/RGS-DTL-043_消息分发_v0.1.md"),
               ],
               "docs/12-工作流/RGS-WBS-001_L4任务进度表_v0.4.md": [
-                  (r"..\\..\\deploy\\code-logs-verification-report.md", "../deploy/code-logs-verification-report.md"),
+                  (r"..\..\deploy\code-logs-verification-report.md", "../deploy/code-logs-verification-report.md"),
               ],
               "docs/13-实现规格/RGS-SPEC-000_详细设计规格化总表.md": [
                   ("[RGS-SPEC-DTL-038](RGS-SPEC-DTL-038_实现规格书.md)", "RGS-SPEC-DTL-038（待创建）"),
