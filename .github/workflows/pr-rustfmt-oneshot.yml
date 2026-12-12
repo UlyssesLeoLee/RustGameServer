@@ -1,0 +1,39 @@
+name: PR Rustfmt One-shot
+
+on:
+  push:
+    branches:
+      - chore/agent-context-prune-20261211-v1
+
+permissions:
+  contents: write
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR branch
+        uses: actions/checkout@v4
+        with:
+          ref: chore/agent-context-prune-20261211-v1
+          fetch-depth: 0
+      - name: Install repository Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: 1.98.1
+          components: rustfmt
+      - name: Apply rustfmt
+        run: cargo fmt --all
+      - name: Verify formatting
+        run: cargo fmt --all -- --check
+      - name: Commit formatting changes
+        run: |
+          if git diff --quiet; then
+            echo "Rust sources are already formatted."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git commit -m "style: apply rustfmt across RustGameServer workspace"
+          git push origin HEAD:chore/agent-context-prune-20261211-v1
