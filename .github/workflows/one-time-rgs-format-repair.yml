@@ -1,0 +1,42 @@
+name: One-time RGS Rust formatting repair
+
+on:
+  push:
+    branches:
+      - "ci/repair-rgs-format"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: one-time-rgs-format-repair
+  cancel-in-progress: false
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install repository Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: 1.98.1
+          components: rustfmt
+      - name: Format workspace
+        run: cargo fmt --all
+      - name: Commit formatting-only changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u -- '*.rs'
+          if git diff --cached --quiet; then
+            echo "No Rust formatting changes."
+            exit 0
+          fi
+          git diff --cached --check
+          git diff --cached --stat
+          git commit -m "style: format Rust workspace"
+          git push origin HEAD:refs/heads/ci/repair-rgs-format
