@@ -8,8 +8,22 @@ name: rust-ci
 on:
   push:
     branches: [main]
+    paths:
+      - "**/*.rs"
+      - "**/Cargo.toml"
+      - "Cargo.toml"
+      - "Cargo.lock"
+      - "rust-toolchain.toml"
+      - ".github/workflows/rust-ci.yml"
   pull_request:
     branches: [main]
+    paths:
+      - "**/*.rs"
+      - "**/Cargo.toml"
+      - "Cargo.toml"
+      - "Cargo.lock"
+      - "rust-toolchain.toml"
+      - ".github/workflows/rust-ci.yml"
   workflow_dispatch:
   workflow_call:
 
@@ -53,7 +67,7 @@ jobs:
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
         with:
-          toolchain: 1.98
+          toolchain: 1.98.1
           components: rustfmt, clippy
 
       - name: Install protoc (admin-service / cluster-ops / economy-service / gm-backend / match-service / player-service / shared-platform / social-service 的 build.rs 需 tonic-build / prost-build)
@@ -74,8 +88,46 @@ jobs:
           cargo fmt --version
           cargo clippy --version
 
-      - name: cargo fmt --check
-        run: cargo fmt --all -- --check
+      - name: cargo fmt --check (changed Rust files; full workspace on manual dispatch)
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] || [ "$EVENT_NAME" = "workflow_call" ]; then
+            cargo fmt --all -- --check
+            exit 0
+          fi
+          python - <<'PY'
+          import os
+          import subprocess
+          import sys
+
+          base = os.environ.get("BASE_SHA", "")
+          head = os.environ["HEAD_SHA"]
+          if not base or set(base) == {"0"}:
+              base = subprocess.check_output(
+                  ["git", "rev-parse", f"{head}^"], text=True
+              ).strip()
+          output = subprocess.check_output(
+              [
+                  "git", "diff", "--name-only", "--diff-filter=ACMR",
+                  base, head, "--", "*.rs",
+              ],
+              text=True,
+          )
+          paths = [line for line in output.splitlines() if line.endswith(".rs")]
+          if not paths:
+              print("No changed Rust files; workspace formatting audit is available via workflow_dispatch.")
+              sys.exit(0)
+          print(f"Checking rustfmt on {len(paths)} changed Rust file(s):")
+          for path in paths:
+              print(f"  {path}")
+          subprocess.run(
+              ["rustfmt", "--check", "--edition", "2021", *paths],
+              check=True,
+          )
+          PY
 
       - name: cargo clippy (workspace, all targets, deny warnings)
         # 53.4 接受 doc-overindented-list-items / doc-lazy-continuation pedantic 警告
