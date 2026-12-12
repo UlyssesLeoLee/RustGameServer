@@ -32,7 +32,7 @@ jobs:
                   continue
               for source in root.rglob("*.rs"):
                   original = source.read_bytes()
-                  normalized = original.replace(b"\\r\\n", b"\\n").replace(b"\\r", b"\\n")
+                  normalized = original.replace(b"\r\n", b"\n").replace(b"\r", b"\n")
                   if normalized != original:
                       source.write_bytes(normalized)
           PY
