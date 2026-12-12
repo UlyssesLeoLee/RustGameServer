@@ -22,6 +22,20 @@ jobs:
         with:
           toolchain: 1.98.1
           components: rustfmt
+      - name: Normalize Rust source line endings
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          for root in (Path("crates"), Path("tools")):
+              if not root.exists():
+                  continue
+              for source in root.rglob("*.rs"):
+                  original = source.read_bytes()
+                  normalized = original.replace(b"\\r\\n", b"\\n").replace(b"\\r", b"\\n")
+                  if normalized != original:
+                      source.write_bytes(normalized)
+          PY
       - name: Apply rustfmt
         run: cargo fmt --all
       - name: Verify formatting
