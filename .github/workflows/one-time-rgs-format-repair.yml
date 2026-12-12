@@ -25,6 +25,16 @@ jobs:
         with:
           toolchain: 1.98.1
           components: rustfmt
+      - name: Normalize malformed Rust line endings
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          path = Path("crates/economy-service/src/shop_service.rs")
+          data = path.read_bytes()
+          normalized = data.replace(b"\\r\\n", b"\\n").replace(b"\\r", b"\\n")
+          if normalized != data:
+              path.write_bytes(normalized)
+          PY
       - name: Format workspace
         run: cargo fmt --all
       - name: Commit formatting-only changes
