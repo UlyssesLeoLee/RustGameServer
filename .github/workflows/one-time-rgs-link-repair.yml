@@ -106,7 +106,7 @@ jobs:
                    "灰度判定服务设计（文档待补，per canary weight 来源）"),
               ],
               "docs/deploy/cdn-it-report.md": [
-                  ("../00-基准与治理/requirements/", "../00-基准与治理/RGS-REQ-004_附件C_可追溯性矩阵.md"),
+                  ("../00-基本与治理/requirements/", "../00-基准与治理/RGS-REQ-004_附件C_可追溯性矩阵.md"),
               ],
               "docs/deploy/README.md": [
                   ("../12-工作流/RGS-PLAN-001_项目实施计划_v0.8.md", "../12-工作流/RGS-PLAN-001_项目实施计划_v1.0.md"),
