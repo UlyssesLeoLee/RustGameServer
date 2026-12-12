@@ -1,0 +1,15 @@
+[submodule "docs-parallel/wt-a"]
+	path = docs-parallel/wt-a
+	url = https://github.com/UlyssesLeoLee/RustGameServer.git
+[submodule "docs-parallel/wt-b"]
+	path = docs-parallel/wt-b
+	url = https://github.com/UlyssesLeoLee/RustGameServer.git
+[submodule "docs-parallel/wt-c"]
+	path = docs-parallel/wt-c
+	url = https://github.com/UlyssesLeoLee/RustGameServer.git
+[submodule "docs-parallel/wt-d"]
+	path = docs-parallel/wt-d
+	url = https://github.com/UlyssesLeoLee/RustGameServer.git
+[submodule "docs-parallel/wt-e"]
+	path = docs-parallel/wt-e
+	url = https://github.com/UlyssesLeoLee/RustGameServer.git
